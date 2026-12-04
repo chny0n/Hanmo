@@ -291,11 +291,12 @@ body.hanmo-policy-legacy.hanmo-refined main > .f-dirt-down { width: min(1056px, 
 body.hanmo-policy-legacy.hanmo-refined .titleContainer { top: 0; }
 body.hanmo-policy-legacy.hanmo-refined .titleContainer h1 { font-size: 28px; }
 body.hanmo-policy-legacy.hanmo-refined .container { width: 100%; margin-top: 16px; }
-body.hanmo-developer.hanmo-refined .container { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); align-items: start; gap: 24px 40px; }
+body.hanmo-developer.hanmo-refined .container { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); align-items: start; gap: 24px 40px; }
 body.hanmo-developer.hanmo-refined .container > .info { width: 100%; margin: 0; padding: 16px 0; }
 body.hanmo-developer.hanmo-refined .info.blueBox + .info.blueBox { border-top: 0; }
 body.hanmo-developer.hanmo-refined .info > h2 { font-size: 20px; margin: 0; }
 body.hanmo-developer.hanmo-refined .info > hr { width: 100%; background: var(--hm-line); margin: 16px 0; }
+body.hanmo-developer.hanmo-refined .container > .info { line-height: 1.4; } /* developer.css의 고정 줄 높이(30px)가 작은 글자 위아래에 빈 공간을 만들어 이름·전공 간격이 넓어 보이지 않게 합니다. */
 .hanmo-refined .developer-bio h3 { margin: 0 0 9px; font-size: 20px; }
 .hanmo-refined .developer-bio p { margin: 0; font-size: 13px; color: var(--hm-readable); }
 /* 원개발자 CV 링크는 소속 아래에 작은 테두리 버튼으로 둡니다. */
