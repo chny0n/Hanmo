@@ -328,6 +328,14 @@ body.hanmo-developer.hanmo-refined .container > .button { grid-column: 1 / -1; j
 body.hanmo-policy-legacy.hanmo-refined .box { width: min(720px, 100%); border-radius: 0; background: transparent; border-top: 1px solid var(--hm-line); }
 body.hanmo-policy-legacy.hanmo-refined .box.time { height: auto; min-height: 180px; padding: 20px 0; }
 body.hanmo-policy-legacy.hanmo-refined .box p > span { font-size: 30px; font-variant-numeric: tabular-nums; }
+/* 결과 보고서의 대기열·돌발상황 발생 줄 아래를 띄워 소요 시간과 구분합니다. */
+body.hanmo-result.hanmo-refined .box.time .report-settings { margin-bottom: 12px; }
+/* 첫 줄(연습 모드) 위와 ※ 안내 문구 아래 여백을 같게 맞춥니다. 글자 크기마다 다른 기본 p 여백과 세로 가운데 정렬로 생기는 차이를 없앱니다. */
+body.hanmo-result.hanmo-refined .box.time { min-height: 0; justify-content: flex-start; padding-block: 24px; }
+body.hanmo-result.hanmo-refined .box.time > p:first-child { margin-top: 0; }
+body.hanmo-result.hanmo-refined .box.time > p:last-child { margin-bottom: 0; }
+/* ※ 안내 문구는 SELECT 소요 시간 줄과 12px 띄웁니다. */
+body.hanmo-result.hanmo-refined .box.time > .caption { margin-top: 12px; }
 body.hanmo-policy-legacy.hanmo-refined .caption { color: #bdceda; font-size: 13px; }
 body.hanmo-policy-legacy.hanmo-refined .box.button { width: 220px; background: #f4c76c; border-radius: 4px; }
 body.hanmo-pc-only-layout.hanmo-refined main { word-break: keep-all; overflow-wrap: break-word; }
